@@ -85,9 +85,8 @@ PC1 --ping 10.7.57.66--> R1 (ruta hacia 10.7.57.64/27 vía Tunnel2)
 ## Documentación de la red
 
 ### Topología
-
-![Topología](<img width="393" height="340" alt="image" src="https://github.com/user-attachments/assets/41145864-30c2-4ef0-8278-9cfd6144b800" />
-)
+|<img width="393" height="340" alt="image" src="https://github.com/user-attachments/assets/2da6d4d3-7fd5-4ee0-aa12-10801dd2ab7a" />
+|
 
 ### Interfaces y direccionamiento
 
